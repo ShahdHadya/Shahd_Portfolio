@@ -1,0 +1,317 @@
+:root {
+  --gradient: linear-gradient(120deg, #ff7ce3, #7eb6ff, #ffe88f);
+  --bg: #fff7fc;
+  --text: #2d2d2d;
+  --accent: #5b34da;
+  --container: 1100px;
+  font-family: "Poppins", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); }
+
+.header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 2px solid #eee;
+  z-index: 100;
+}
+.nav-container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+.logo span { color: #ff5ab7; }
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.nav-links a:hover { color: var(--accent); }
+
+.hero {
+  background: var(--gradient);
+  color: #fff;
+  padding: 5rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.hero-text span { color: #fff; }
+.subtitle {
+  margin: 1rem 0 2rem;
+  font-size: 1.2rem;
+}
+.hero-img img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  margin-top: 2rem;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+.btn {
+  display: inline-block;
+  background: #fff;
+  color: var(--accent);
+  padding: 0.7rem 1.2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #ff5ab7;
+  color: #fff;
+  transform: translateY(-2px);
+}
+.btn.small { padding: 0.5rem 1rem; }
+
+
+.about {
+  max-width: var(--container);
+  margin: 3rem auto;
+  text-align: center;
+}
+.section-title {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+.skills {
+  background: #f3f1ff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.skill-card {
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  border-radius: 15px;
+  color: #fff;
+  transition: transform 0.3s;
+}
+.skill-card:hover { transform: scale(1.05); }
+.html { background: #b264a8; }
+.css { background: #77bcce; }
+.js { background: #fbeb59; color: #222; }
+.git { background: #ef4b4b; }
+.ux { background: #ffb6c1; color: #222; }
+.react { background: #00c6ff; }
+
+.projects {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: var(--container);
+  margin: 2rem auto;
+}
+.project {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.project:hover { transform: translateY(-5px); }
+.project img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.project-info {
+  padding: 1rem;
+  color: #333;
+}
+
+/* === CONTACT === */
+.contact {
+  background: var(--gradient);
+  color: #fff;
+  text-align: center;
+  padding: 4rem 1rem;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin: 1.5rem auto;
+}
+.contact-form input,
+.contact-form textarea {
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem;
+  font-family: inherit;
+}
+.contact-form button {
+  background: #fff;
+  color: var(--accent);
+  border: none;
+  border-radius: 25px;
+  padding: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background: #ff5ab7;
+  color: #fff;
+}
+.social-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+.social-links a:hover { border-color: #fff; }
+
+
+.footer {
+  background: #fff;
+  text-align: center;
+  padding: 1rem;
+  color: #777;
+}
+
+
+
+.weather-icon-area {
+  background: linear-gradient(135deg, #a0d8ff, #f0f9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;              
+  border-bottom: 1px solid #eee;
+}
+
+.weather-icon-area img {
+  width: 80px;
+  height: 80px;
+  border-radius: 20%;
+  object-fit: contain;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-icon-area img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+
+.todo-icon-area {
+  background: linear-gradient(135deg, #fff6b7, #f6416c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; 
+  border-bottom: 1px solid #eee;
+}
+
+.todo-icon-area img {
+  width: 80px;
+  height: 80px;
+  border-radius: 20%;
+  object-fit: contain;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.todo-icon-area img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* === COLOR PALETTE GENERATOR ICON STYLE (ICON VERSION) === */
+.palette-icon-area {
+  background: linear-gradient(135deg, #edbce7, #f9f6f6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border-bottom: 1px solid #eee;
+}
+
+.palette-icon-area img {
+  width: 80px;
+  height: 80px;
+  border-radius: 20%;
+  object-fit: contain;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.palette-icon-area img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+
+
+
+.hero-img img {
+  width: 120px;          
+  height: 120px;         
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin-top: 2rem;
+  object-fit: cover;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}

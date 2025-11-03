@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shahd Hadia — Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container nav-container">
+      <h1 class="logo">Shahd<span>Hadia</span></h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section id="home" class="hero">
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h2>Hello, I'm <span>Shahd Hadia</span></h2>
+        <p class="subtitle">Frontend Developer • Creative Designer</p>
+        <a href="#projects" class="btn">View My Work</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://cdn3.iconfinder.com/data/icons/web-development-168/512/Woman_Web_Developer2.png" alt="Shahd Hadia photo">
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="about" class="about container">
+    <h2 class="section-title">About Me</h2>
+    <p>
+            I’m a web developer and student interested in building accessible,
+            responsive websites. I study Software Engineering and I enjoy turning
+            ideas into usable interfaces.
+    </p>
+  </section>
+
+ 
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card html">HTML5</div>
+        <div class="skill-card css">CSS3 / Flexbox / Grid</div>
+        <div class="skill-card js">JavaScript</div>
+        <div class="skill-card git">Git & GitHub</div>
+        <div class="skill-card ux">Figma / UX Design</div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="project-grid">
+
+        
+        <article class="project">
+  <div class="project-image todo-icon-area">
+    <img src="https://cdn-icons-png.flaticon.com/512/3649/3649463.png" alt="To-Do App icon">
+  </div>
+  <div class="project-info">
+    <h3>To-Do List Web App</h3>
+    <p>
+      A simple and interactive To-Do List web application built using HTML, CSS, and JavaScript.
+      Users can add, edit, and delete tasks with smooth animations and local storage support.
+    </p>
+    <a href="https://github.com/ShahdHadya/todo-app" target="_blank" class="btn small">GitHub</a>
+  </div>
+</article>
+
+        
+        <article class="project">
+  <div class="project-image weather-icon-area">
+    <img src="https://cdn.jim-nielsen.com/ios/512/weather-2019-02-07.png?rf=1024" alt="Weather App icon">
+  </div>
+  <div class="project-info">
+    <h3>Weather App</h3>
+    <p>
+      A JavaScript web app that shows live weather data using the OpenWeather API.
+      It displays temperature, humidity, and weather icons dynamically for any city.
+    </p>
+    <a href="https://github.com/ShahdHadya/weather-app" target="_blank" class="btn small">GitHub</a>
+  </div>
+</article>
+
+
+
+
+<article class="project">
+  <div class="project-image palette-icon-area">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4_K4zEW4eFHRXqiWxF6uZlpXItHZx2H4FbQ&s" alt="Color Palette icon">
+  </div>
+  <div class="project-info">
+    <h3>Color Palette Generator</h3>
+    <p>
+      A creative Color Palette Generator built with JavaScript that produces random, beautiful color combinations.
+      Users can copy hex codes and save favorite palettes for design inspiration.
+    </p>
+    <a href="https://github.com/ShahdHadya/color-palette-generator" target="_blank" class="btn small">GitHub</a>
+  </div>
+</article>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form action="mailto:202303624@bethlehem.edu" method="post" enctype="text/plain" class="contact-form">
+        <input type="text" name="Name" placeholder="Your Name" required>
+        <input type="email" name="Email" placeholder="Your Email" required>
+        <textarea name="Message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="social-links">
+        <a href="https://github.com/ShahdHadya" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <p>© <span id="year"></span> Shahd Hadia — Built Colorful Portfolio with HTML & CSS • Deployed on GitHub Pages✨</p>
+  </footer>
+
+  
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
